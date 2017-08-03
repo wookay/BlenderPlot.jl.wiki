@@ -1,5 +1,5 @@
 - Line Plots
- * https://juliaplots.github.io/tutorial/
+  * https://juliaplots.github.io/tutorial/
 ```julia
 x = 1:10; y = rand(10) # These are the plotting data
 plot(x,y)
