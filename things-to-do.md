@@ -1,3 +1,6 @@
+- BlenderSciViz
+  * https://github.com/zeffii/BlenderSciViz/blob/master/README.md
+
 - Line Plots
   * https://juliaplots.github.io/tutorial/
 ```julia
