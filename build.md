@@ -25,7 +25,7 @@ julia> using PyCall
 ```
 
 * pyjulia
- - https://github.com/JuliaPy/pyjulia
+  - https://github.com/JuliaPy/pyjulia
 ```
 pyjulia$ /usr/local/Frameworks/Python.framework/Versions/3.6/bin/pip3 install .
 ```
