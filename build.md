@@ -1,9 +1,13 @@
 ### mac
 * cmake 3.10.2
-`$ brew upgrade cmake`
+```
+$ brew upgrade cmake
+```
 
 * boost-python 1.66.0_1
-`$ brew install boost-python --with-python3`
+```
+$ brew install boost-python --with-python3
+```
 
 * Python 3.6.4
 ```
