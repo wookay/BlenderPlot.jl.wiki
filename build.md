@@ -1,2 +1,2 @@
 * mac Python build
-`--enable-framework`
+`./configure --enable-framework=/usr/local/Frameworks`
