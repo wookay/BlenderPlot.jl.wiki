@@ -1,5 +1,5 @@
 ### mac 
-* build Python 3.6.4
+* build Python 3.6.2
 ```
 $ ./configure --enable-framework=/usr/local/Frameworks
 $ make
