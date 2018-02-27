@@ -1,8 +1,10 @@
 ### mac 
 * build Python 3.6.4
-`$ ./configure --enable-framework=/usr/local/Frameworks`
-`$ make`
-`$ sudo make install`
+```
+$ ./configure --enable-framework=/usr/local/Frameworks
+$ make
+$ sudo make install
+```
 
 * build PyCall.jl
 ```julia-repl
