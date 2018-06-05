@@ -6,5 +6,5 @@ serv = osc.Server("bpy")
 serv.start(5005)
 
 o = bpy.context.object
-o.rotation_euler[1] += deg2rad(90)
+o.rotation_euler[1] += deg2rad(10)
 ```
