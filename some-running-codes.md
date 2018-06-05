@@ -5,6 +5,6 @@ using PyCall, ColorTypes, Colors
 serv = osc.Server("bpy")
 serv.start(5005)
 
-o = bpy.context.object
+o = bpy.context.active_object
 o.rotation_euler[1] += deg2rad(10)
 ```
