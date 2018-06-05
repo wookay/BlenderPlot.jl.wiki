@@ -1,3 +1,12 @@
+```julia
+using UUIDs
+pkg = Base.PkgId(UUID("bf623aeb-1218-402c-922b-c259951e1c13"), "PushInterface")
+sourcepath = Base.locate_package(pkg)
+include(normpath(dirname(sourcepath), "..", "examples", "blenderplot", "example.jl"))
+include(normpath(dirname(sourcepath), "..", "examples", "pushinterface", "rtmidi", "set_led.jl"))
+```
+
+
 ```python
 # ~/blender-build/blender/release/scripts/modules/web.py
 import pyuv
