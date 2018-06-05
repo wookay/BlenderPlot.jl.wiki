@@ -1,8 +1,4 @@
 ```
-@pyimport web
-serv = web.Server()
-serv.start(1234)
-
 using PyCall, ColorTypes, Colors
 
 @pyimport osc
