@@ -4,9 +4,10 @@
 select_by_type("CURVE")
 ```
 
+* Object - Transform - Origin to Geometry
+
 * [3D View]
   - s (Scale)
 
-* Object - Transform - Origin to Geometry
 * [Properties]
   - Data - Geometry - Extrude (Alt)
