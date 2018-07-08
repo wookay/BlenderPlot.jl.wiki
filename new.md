@@ -11,3 +11,9 @@ select_by_type("CURVE")
 
 * [Properties]
   - Data - Geometry - Extrude (Alt)
+
+
+```
+julia> bpy.data.materials[1].diffuse_color=(1,0,0)
+(1, 0, 0)
+```
