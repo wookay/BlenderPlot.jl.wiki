@@ -10,7 +10,7 @@ select_by_type("CURVE")
   - s (Scale)
 
 * [Properties]
-  - Data - Geometry - Extrude (Alt)
+  - Data - Geometry - Extrude <Alt>
 
 
 ```
