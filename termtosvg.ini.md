@@ -7,7 +7,7 @@ cursorColor = #C7C7C7
 color0 = #000000
 color1 = #c91b00
 color2 = #00C200
-color3 = #00C4C7
+color3 = #c7c400
 color4 = #63c191
 color5 = #C730CA
 color6 = #00c5c7
@@ -25,6 +25,7 @@ color15 = #FFFFFF
 
 ```
 color1 = #c91b00   ; red
+color3 = #c7c400   ; yellow
 color4 = #63c191   ; blue
 color6 = #00c5c7   ; cyan
 color9 = #c96c65   ; logo red
