@@ -21,3 +21,15 @@ color13 = #8b5fab
 color14 = #67FCFF
 color15 = #FFFFFF
 ```
+
+
+```
+color1 = #c91b00   ; red
+color4 = #63c191   ; blue
+color6 = #00c5c7   ; cyan
+color9 = #c96c65   ; logo red
+color10 = #00c200  ; logo green
+color12 = #4666cc  ; logo blue
+color13 = #8b5fab  ; logo purple
+color14 = #67FCFF  ; light-cyan
+```
