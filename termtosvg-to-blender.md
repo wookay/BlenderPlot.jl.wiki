@@ -1,3 +1,4 @@
-* term frame
-* animation
+- term frame
+- animation
+
 * poptart
